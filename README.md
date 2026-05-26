@@ -8,7 +8,7 @@ I build systems that sit at the intersection of AI, analytics, and real-world au
 
 ## What I'm actually building
 
-### [Consuela](https://github.com/vanjapaulik/unified-bot) — Family AI assistant (Telegram)
+### Consuela — Family AI assistant (Telegram)
 A personal/family bot for my wife Laura and me. Natural language in Croatian. It manages our shopping lists, Google Calendar, Gmail, reminders, and even watches the Miele washing machine. Intent classification via Claude Haiku on every message; Sonnet for real replies. Voice via Whisper. Deployed on Railway.
 
 > *Name courtesy of Laura: "Nisam ja tvoja Consuela."*
@@ -17,14 +17,14 @@ A personal/family bot for my wife Laura and me. Natural language in Croatian. It
 
 ---
 
-### [Infinitum Beauty](https://infinitum.beauty) — Ops agent for a beauty salon
+### [Infinitum Beauty](https://infinitum.beauty) — Ops agent for a beauty salon (private)
 CI/CD-style ops agent for my wife's premium beauty salon in Osijek. Claude Code lives in an `infinitum-ops` repo and opens PRs on the Next.js website. Google Ads → `/quiz` → Setmore booking funnel, built and maintained autonomously.
 
 **Stack:** Next.js · Vercel · GA4 · GTM · Setmore API · Claude Code
 
 ---
 
-### [Whales vs Minnows](https://github.com/vanjapaulik/whales-vs-minnows) — Cohort analytics
+### Whales vs Minnows — Cohort analytics
 Subscriber segmentation and LTV analytics pipeline. Identifies high-value cohorts vs noise, feeds into growth strategy.
 
 **Stack:** Python · PostgreSQL · AWS Lambda · Pandas
