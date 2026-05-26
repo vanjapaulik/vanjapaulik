@@ -2,7 +2,9 @@
 
 **Engineering × Product × Data — Osijek, Croatia**
 
-I build systems that sit at the intersection of AI, analytics, and real-world automation. Freelancer, formerly 5+ years as Engineering Lead at [Mechanism Ventures](https://mechanism.vc). I care about the impact, not just the implementation.
+7 years as a staff-level Engineering Lead at a growth-stage startup — owning everything from infrastructure and data pipelines to AI systems and product strategy. I think like a founder, build like an engineer.
+
+Currently freelancing. Open to senior IC and engineering lead roles.
 
 ---
 
